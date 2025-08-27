@@ -1,0 +1,19 @@
+=== PERSON TRACKING & ACTIVITY LOG ===
+Total People Entered: 3
+Total People Exited: 2
+Current People Inside: 1
+Unique People Detected: 1
+
+=== ACTIVITY LOG ===
+Person_1 IN at 2025-08-21 10:21:45
+Person_1 OUT at 2025-08-21 10:21:46
+Person_1 IN at 2025-08-21 10:21:59
+Person_1 OUT at 2025-08-21 10:22:01
+Person_1 IN at 2025-08-21 10:22:03
+
+=== DETAILED APPEARANCE LOG ===
+ID,Event,Timestamp
+Person_1,first_appearance,2025-08-21 10:21:39
+
+=== SUMMARY: Total Appearances per Person ===
+Person_1,total_appearances,147,final_status,in

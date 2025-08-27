@@ -1,0 +1,75 @@
+============================================================
+        PERSON TRACKING & ACTIVITY REPORT
+============================================================
+Generated on: 2025-08-21 10:22:06
+Session Duration: 148 frames processed
+Detection Line Position: 320 pixels (center)
+Detection Threshold: ±25 pixels
+
+========================================
+        SUMMARY STATISTICS
+========================================
+Total People Entered: 3
+Total People Exited: 2
+Net People Inside: 1
+Unique People Detected: 1
+Currently Tracked: 1
+
+Average Tracking Duration: 147.0 frames per person
+Longest Tracked Person: Person_1 (147 frames)
+
+========================================
+        ACTIVITY TIMELINE
+========================================
+  1. Person_1 IN at 2025-08-21 10:21:45
+  2. Person_1 OUT at 2025-08-21 10:21:46
+  3. Person_1 IN at 2025-08-21 10:21:59
+  4. Person_1 OUT at 2025-08-21 10:22:01
+  5. Person_1 IN at 2025-08-21 10:22:03
+
+========================================
+        DETAILED PERSON DATA
+========================================
+
+--- Person_1 ---
+Status: in
+Total Detections: 147
+First Detected: Frame 2
+Last Seen: 2025-08-21 10:22:06
+Disappeared Frames: 0
+Current Position: (301, 280)
+Bounding Box: (5, 83, 598, 478)
+Movement Pattern: left -> on_line -> right -> on_line -> left -> on_line -> right -> on_line
+Current Side: on_line
+Distance from Detection Line: 19 pixels
+
+========================================
+        FIRST APPEARANCE LOG
+========================================
+Person ID, Event, Timestamp
+----------------------------------------
+Person_1,first_appearance,2025-08-21 10:21:39
+
+========================================
+        TRACKING PERFORMANCE
+========================================
+Active Persons (recently seen): 1
+Inactive Persons (lost tracking): 0
+
+Status Distribution:
+  In: 1
+
+Detection Settings:
+  YOLO Confidence Threshold: 0.4
+  Maximum Tracking Distance: 300 pixels
+  Disappeared Threshold: 200 frames
+  Skip Frames: 1
+
+========================================
+        LEGACY FORMAT
+========================================
+Person_1,total_appearances,147,final_status,in
+
+============================================================
+                    END OF REPORT
+============================================================
